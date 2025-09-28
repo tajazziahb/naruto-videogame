@@ -3,7 +3,7 @@
 A simple JavaScript project that simulates an anime-style battle sequence in the browser console.  
 The fight plays out round by round with **narration**, character actions, and a final winner.
 
-[Click here to view](https://tic-tac-toe-liart-tau-76.vercel.app/)  
+[Click here to view](https://naruto-videogame.vercel.app/)  
 ![screenshot](img/shinobi.png "Naruto vs Sasuke vs Gaara console battle")
 
 ---
